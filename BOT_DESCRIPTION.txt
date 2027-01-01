@@ -1,0 +1,1 @@
+Automatically monitors @nunoridesbikes for new YouTube uploads and posts them to a Discord channel with the title, thumbnail, upload date and direct link. Tracks announced videos to prevent duplicates.
